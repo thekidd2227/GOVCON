@@ -7,6 +7,7 @@ const NAV = [
   { href: "#certifications", label: "Certifications" },
   { href: "#past-performance", label: "Past Performance" },
   { href: "#vendor-info", label: "Vendor Info" },
+  { href: "/property-management", label: "Property Management" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -33,7 +34,7 @@ export function NavBar() {
             Contracting Group
           </span>
         </Link>
-        <nav className="hidden md:flex items-center gap-7 text-[14px] text-arcg-navy/85">
+        <nav className="hidden lg:flex items-center gap-5 text-[14px] text-arcg-navy/85">
           {NAV.slice(1, -1).map((item) => (
             <Link
               key={item.href}
@@ -44,6 +45,9 @@ export function NavBar() {
             </Link>
           ))}
         </nav>
+        <Link href="/property-management" className="text-sm text-arcg-navy lg:hidden">
+          Property Management
+        </Link>
         <CtaButton href="#contact" variant="primary" className="hidden sm:inline-flex">
           Request Capabilities Call
         </CtaButton>
